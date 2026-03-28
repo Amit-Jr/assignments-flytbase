@@ -1,0 +1,3 @@
+angchain 
+openai 
+opencv-python
